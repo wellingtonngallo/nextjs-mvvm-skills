@@ -1,0 +1,32 @@
+[
+  {
+    "skills": [
+      "styling-with-flowbite-react"
+    ],
+    "query": "Quero a cor da marca verde em todos os botões.",
+    "expected_behavior": [
+      "Define --color-primary-* no @theme",
+      "Usa o tema, não className espalhado"
+    ]
+  },
+  {
+    "skills": [
+      "styling-with-flowbite-react"
+    ],
+    "query": "Os modais no celular ficam pequenos, quero tela cheia.",
+    "expected_behavior": [
+      "Muda no createTheme global, não em cada modal",
+      "Respeita barra fixa e safe-area"
+    ]
+  },
+  {
+    "skills": [
+      "styling-with-flowbite-react"
+    ],
+    "query": "Select do Conform dá aviso de key no flowbite.",
+    "expected_behavior": [
+      "Tira key do getSelectProps antes de espalhar",
+      "Passa key direto"
+    ]
+  }
+]

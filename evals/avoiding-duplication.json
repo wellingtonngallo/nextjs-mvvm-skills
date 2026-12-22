@@ -1,0 +1,32 @@
+[
+  {
+    "skills": [
+      "avoiding-duplication"
+    ],
+    "query": "Cria uma função para formatar dinheiro em reais.",
+    "expected_behavior": [
+      "Procura antes em src/utils por money/currency/brl",
+      "Reusa se existir"
+    ]
+  },
+  {
+    "skills": [
+      "avoiding-duplication"
+    ],
+    "query": "Preciso validar telefone no cadastro e na venda.",
+    "expected_behavior": [
+      "Usa uma regex/schema só",
+      "Reaproveita com .extend/.pick"
+    ]
+  },
+  {
+    "skills": [
+      "avoiding-duplication"
+    ],
+    "query": "Duas telas têm cálculos parecidos mas com regras diferentes.",
+    "expected_behavior": [
+      "Não junta à força",
+      "Explica que duplicação acidental é melhor que abstração errada"
+    ]
+  }
+]

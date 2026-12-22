@@ -1,0 +1,34 @@
+[
+  {
+    "skills": [
+      "structuring-mvvm-screens"
+    ],
+    "query": "Cria a tela de lista de fornecedores com busca.",
+    "expected_behavior": [
+      "Cria index, page, model e view na pasta da tela",
+      "View sem useState/useEffect",
+      "Busca fica na URL (searchParams) e acesso a dados no serviço"
+    ]
+  },
+  {
+    "skills": [
+      "structuring-mvvm-screens"
+    ],
+    "query": "Esse componente de filtro tem useState e useEffect dentro do .tsx, arruma.",
+    "expected_behavior": [
+      "Move estado e efeitos para <Comp>.model.ts",
+      "O .tsx só chama o hook e desenha"
+    ]
+  },
+  {
+    "skills": [
+      "structuring-mvvm-screens"
+    ],
+    "query": "Onde coloco a regex de CEP e o limite de 80 caracteres do nome?",
+    "expected_behavior": [
+      "Regex em src/regex/Regex.ts",
+      "Limite em src/constants",
+      "Não deixa os valores soltos no componente"
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "skills": [
+      "checking-accessibility"
+    ],
+    "query": "Cria um modal de confirmar exclusão.",
+    "expected_behavior": [
+      "Usa o Modal do flowbite-react, não recria",
+      "Título ligado, foco volta para quem abriu, Esc fecha",
+      "Botões com texto claro"
+    ]
+  },
+  {
+    "skills": [
+      "checking-accessibility"
+    ],
+    "query": "Tem um botão só com ícone de lixeira na tabela.",
+    "expected_behavior": [
+      "Adiciona aria-label",
+      "Ícone com aria-hidden",
+      "Alvo de 44px no celular"
+    ]
+  },
+  {
+    "skills": [
+      "checking-accessibility"
+    ],
+    "query": "Formulário de cadastro mostra erro só em vermelho.",
+    "expected_behavior": [
+      "Erro com texto, aria-invalid e aria-describedby",
+      "Foco no primeiro campo com erro",
+      "Não usa só cor"
+    ]
+  }
+]

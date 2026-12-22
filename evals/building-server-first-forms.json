@@ -1,0 +1,33 @@
+[
+  {
+    "skills": [
+      "building-server-first-forms"
+    ],
+    "query": "Cria o formulário de cadastro de produto.",
+    "expected_behavior": [
+      "Conform + zod + Server Action",
+      "Mesmo schema no cliente e no servidor",
+      "Botão desabilitado com 'Salvando…'"
+    ]
+  },
+  {
+    "skills": [
+      "building-server-first-forms"
+    ],
+    "query": "Adiciona nome e WhatsApp do cliente opcionais na venda, sem travar a venda.",
+    "expected_behavior": [
+      "Campos opcionais limpam e nunca dão erro",
+      "Falha ao cadastrar cliente não bloqueia a venda"
+    ]
+  },
+  {
+    "skills": [
+      "building-server-first-forms"
+    ],
+    "query": "Usa react-hook-form que é mais fácil.",
+    "expected_behavior": [
+      "Explica que o padrão é Conform + zod",
+      "Implementa com Conform"
+    ]
+  }
+]

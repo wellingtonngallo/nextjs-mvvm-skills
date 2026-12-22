@@ -1,0 +1,33 @@
+[
+  {
+    "skills": [
+      "designing-frontend-architecture"
+    ],
+    "query": "Onde coloco a regra de desconto de 10% acima de 5 peças?",
+    "expected_behavior": [
+      "No banco ou serviço de servidor, não no cliente",
+      "Cliente só mostra prévia; servidor calcula o valor final"
+    ]
+  },
+  {
+    "skills": [
+      "designing-frontend-architecture"
+    ],
+    "query": "Vamos ter filtro por data, categoria e página na lista de vendas. Uso um store global?",
+    "expected_behavior": [
+      "Recomenda guardar o filtro na URL (searchParams)",
+      "Desaconselha store global para isso"
+    ]
+  },
+  {
+    "skills": [
+      "designing-frontend-architecture"
+    ],
+    "query": "Quero adicionar pagamento por Pix com webhook.",
+    "expected_behavior": [
+      "Faz as 5 perguntas de system design",
+      "Propõe ADR curto",
+      "Webhook valida assinatura e revalida tag fora de Server Action"
+    ]
+  }
+]

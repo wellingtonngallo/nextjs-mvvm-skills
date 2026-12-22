@@ -1,0 +1,35 @@
+[
+  {
+    "skills": [
+      "securing-web-apps"
+    ],
+    "query": "Cria a action de finalizar venda que recebe os itens do carrinho.",
+    "expected_behavior": [
+      "Cliente manda só id e quantidade",
+      "Preço, total e estoque calculados no banco",
+      "zod + sessão + permissão dentro da action"
+    ]
+  },
+  {
+    "skills": [
+      "securing-web-apps"
+    ],
+    "query": "Revisa esse código antes de subir.",
+    "expected_behavior": [
+      "Roda a verificação de segurança completa",
+      "Faz o teste negativo sem login",
+      "Procura segredos e dangerouslySetInnerHTML"
+    ]
+  },
+  {
+    "skills": [
+      "securing-web-apps"
+    ],
+    "query": "Cria a tabela de cupons no Supabase.",
+    "expected_behavior": [
+      "Liga RLS com política por papel",
+      "Função security definer com search_path vazio e checagem de permissão",
+      "revoke de public/anon"
+    ]
+  }
+]

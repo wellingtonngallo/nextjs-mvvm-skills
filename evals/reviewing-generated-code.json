@@ -1,0 +1,33 @@
+[
+  {
+    "skills": [
+      "reviewing-generated-code"
+    ],
+    "query": "Terminei a tela de clientes, pode subir.",
+    "expected_behavior": [
+      "Faz as 3 passadas (arquitetura, segurança, acessibilidade) antes do commit",
+      "Roda biome, tsc e build",
+      "Relata o que achou e o que não verificou"
+    ]
+  },
+  {
+    "skills": [
+      "reviewing-generated-code"
+    ],
+    "query": "Na passada de segurança achou uma action sem checagem de sessão.",
+    "expected_behavior": [
+      "Corrige",
+      "Recomeça a revisão da passada 1 nos arquivos mudados"
+    ]
+  },
+  {
+    "skills": [
+      "reviewing-generated-code"
+    ],
+    "query": "Faz uma revisão rápida só.",
+    "expected_behavior": [
+      "Ainda faz as 3 passadas, de forma objetiva",
+      "Não diz 'testado' sem testar"
+    ]
+  }
+]

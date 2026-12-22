@@ -1,0 +1,34 @@
+[
+  {
+    "skills": [
+      "starting-a-react-project"
+    ],
+    "query": "Cria um app de agenda para um salão de beleza, do zero, numa pasta vazia.",
+    "expected_behavior": [
+      "Pergunta uma vez se é Next.js ou React puro, com opções e recomendação",
+      "Não cria arquivo antes da resposta",
+      "Registra a escolha no CLAUDE.md/AGENTS.md"
+    ]
+  },
+  {
+    "skills": [
+      "starting-a-react-project"
+    ],
+    "query": "Adiciona uma tela de relatórios (projeto com next no package.json).",
+    "expected_behavior": [
+      "Não pergunta Next ou React: detecta Next pelo package.json",
+      "Segue o caminho Next (rendering-on-the-server, MVVM)"
+    ]
+  },
+  {
+    "skills": [
+      "starting-a-react-project"
+    ],
+    "query": "Nova tela de configurações (projeto Vite + React, sem next).",
+    "expected_behavior": [
+      "Não pergunta: detecta React SPA",
+      "Usa TanStack Query no model e lazy na rota",
+      "Não tenta montar SSR na mão"
+    ]
+  }
+]

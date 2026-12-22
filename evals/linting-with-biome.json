@@ -1,0 +1,33 @@
+[
+  {
+    "skills": [
+      "linting-with-biome"
+    ],
+    "query": "Configura lint e formatação no projeto novo.",
+    "expected_behavior": [
+      "Usa só Biome, sem ESLint/Prettier",
+      "biome.json com recommended e erros para unused/block/console",
+      "Scripts lint, lint:fix e ci"
+    ]
+  },
+  {
+    "skills": [
+      "linting-with-biome"
+    ],
+    "query": "O Biome reclama de noArrayIndexKey.",
+    "expected_behavior": [
+      "Usa id estável como key",
+      "Não suprime a regra"
+    ]
+  },
+  {
+    "skills": [
+      "linting-with-biome"
+    ],
+    "query": "Subi o Biome de versão e a config quebrou.",
+    "expected_behavior": [
+      "Roda npx biome migrate --write",
+      "Alinha $schema com a versão fixa"
+    ]
+  }
+]

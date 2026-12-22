@@ -1,0 +1,36 @@
+[
+  {
+    "skills": [
+      "rendering-on-the-server"
+    ],
+    "query": "Faz a página de produto público com nome, preço e fotos, que precisa aparecer no Google.",
+    "expected_behavior": [
+      "Page como Server Component, sem 'use client'",
+      "Leitura no servidor pelo serviço, com use cache + cacheLife + cacheTag",
+      "generateMetadata com título e descrição",
+      "Só o botão de adicionar ao carrinho é client"
+    ]
+  },
+  {
+    "skills": [
+      "rendering-on-the-server"
+    ],
+    "query": "O painel está lento: carrega vendas, estoque e clientes um depois do outro.",
+    "expected_behavior": [
+      "Identifica a cascata de await",
+      "Usa Promise.all ou componentes separados",
+      "Envolve cada região lenta em Suspense com skeleton"
+    ]
+  },
+  {
+    "skills": [
+      "rendering-on-the-server"
+    ],
+    "query": "Depois de salvar um produto no admin a vitrine continua mostrando o preço antigo.",
+    "expected_behavior": [
+      "Usa updateTag dentro da Server Action com a tag certa",
+      "Explica que revalidateTag(tag, 'max') é para fora de Server Action",
+      "Não remove o cache inteiro do site"
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "skills": [
+      "breaking-down-components"
+    ],
+    "query": "O SaleForm.tsx tem 400 linhas com busca, carrinho, pagamento e modal.",
+    "expected_behavior": [
+      "Quebra em componentes com nome do que são",
+      "Cada um com responsabilidade única",
+      "Estado vai para .model.ts e só as folhas interativas são client"
+    ]
+  },
+  {
+    "skills": [
+      "breaking-down-components"
+    ],
+    "query": "Card recebe showIcon, isCompact, isAdmin, footerText e footerHref.",
+    "expected_behavior": [
+      "Troca booleanos de modo por composição (children/slots) ou variant tipada",
+      "Explica por quê"
+    ]
+  },
+  {
+    "skills": [
+      "breaking-down-components"
+    ],
+    "query": "Preciso do mesmo selo de estoque baixo em produtos e na venda.",
+    "expected_behavior": [
+      "Extrai para componente compartilhado na segunda ocorrência",
+      "Componente genérico não importa serviço"
+    ]
+  }
+]

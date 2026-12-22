@@ -1,0 +1,34 @@
+[
+  {
+    "skills": [
+      "writing-data-services"
+    ],
+    "query": "Busca os clientes ordenados por nome na tela.",
+    "expected_behavior": [
+      "Cria/usa CustomerService.server.ts com server-only",
+      "Seleciona colunas explícitas",
+      "Tela não chama o banco direto"
+    ]
+  },
+  {
+    "skills": [
+      "writing-data-services"
+    ],
+    "query": "Cria a baixa de estoque ao vender.",
+    "expected_behavior": [
+      "Função do banco atômica, security definer, search_path vazio",
+      "assert de permissão na primeira linha",
+      "Migration versionada"
+    ]
+  },
+  {
+    "skills": [
+      "writing-data-services"
+    ],
+    "query": "O erro do banco aparece cru na tela.",
+    "expected_behavior": [
+      "Mapeia para mensagem clara com cause",
+      "Detalhe só no log do servidor"
+    ]
+  }
+]
